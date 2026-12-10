@@ -59,7 +59,8 @@ docker build -f docker/Dockerfile -t tsar-book-current .
 ## 2. Render HTML and PDF
 
 ```bash
-docker run --rm -u $(id -u):$(id -g) -e HOME=/tmp -v "$PWD":/book tsar-book-current quarto render
+docker run --rm -u $(id -u):$(id -g) -e HOME=/tmp -v "$PWD":/book \
+    tsar-book-current quarto render
 ```
 
 - Output: `docs/index.html` and the other pages, plus `docs/Time-Series-Analysis.pdf`.
