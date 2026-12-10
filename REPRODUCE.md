@@ -61,7 +61,8 @@ The build context is the project root, because the Dockerfile copies `docker/pac
 ## 2. Render HTML and PDF
 
 ```bash
-docker run --rm -u $(id -u):$(id -g) -e HOME=/tmp -v "$PWD":/book tsar-book quarto render
+docker run --rm -u $(id -u):$(id -g) -e HOME=/tmp -v "$PWD":/book \
+    tsar-book quarto render
 ```
 
 - Output: `docs/index.html` and the other pages, plus `docs/Time-Series-Analysis.pdf`. `keep-tex: true` also leaves `Time-Series-Analysis.tex` in the root.
