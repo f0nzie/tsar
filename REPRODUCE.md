@@ -98,8 +98,7 @@ Afterwards `docs/` and `refpackages.bib` were removed from git and ignored, toge
 Known limits:
 
 - The base image is pinned by tag, not digest. The apt packages (TeX Live, fonts, system libraries) are not pinned, and they move with Ubuntu 22.04 updates.
-- The clone came from the local repo. The commits have not been pushed to GitHub.
-- `docs/` is no longer tracked. The upstream GitHub Pages site, which is served from `master/docs`, will not update from this repo.
+- The clone came from the local repo. `origin` (github.com/vlyubchich/tsar) belongs to the authors, so these commits are local and are not pushed. A stranger cloning `origin` gets the authors' state, without the Docker route or these fixes.
 - Numbers and figures were not compared with the authors' published site. R is 4.3.1 here, while the authors used 4.2.2.
 - The VERIFIED tag is text in this file. It applies to commit `2f8c0e6` and expires on any change to the build.
 
@@ -136,4 +135,4 @@ The bare `\begin{align}` in `l08_tsreg1.qmd` sits outside `$$` and is valid LaTe
 
 - Pin the base image by digest. Pin or record the apt package versions.
 - Compare numbers and figures with the authors' published site.
-- Push the commit, then verify from a clone of the GitHub remote.
+- To share the route, publish these commits in a repo you own (a fork, or a patch offered to the authors), then verify from a clone of that remote.
