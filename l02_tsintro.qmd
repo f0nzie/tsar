@@ -52,7 +52,7 @@ Let's try to describe the patterns we see in @fig-sentiment, @fig-JohnsonJohnson
 p <- forecast::autoplot(TSstudio::Michigan_CS) + 
     xlab("") + 
     ylab("Index")
-plotly::ggplotly(p)
+if (knitr::is_html_output()) plotly::ggplotly(p) else p
 ```
 
 ```{r}

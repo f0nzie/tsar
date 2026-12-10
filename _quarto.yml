@@ -1,6 +1,7 @@
 project:
     type: book
     output-dir: docs
+    pre-render: ensure-refpackages.R
 
 book:
     title: Time Series Analysis
@@ -56,6 +57,13 @@ format:
         code-fold: true
         code-link: true
         theme: cosmo
+        fig-width: 8
+        fig-height: 5
+    pdf:
+        documentclass: scrbook
+        classoption: [enabledeprecatedfontcommands]
+        pdf-engine: xelatex
+        keep-tex: true
         fig-width: 8
         fig-height: 5
 

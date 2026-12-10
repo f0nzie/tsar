@@ -64,7 +64,7 @@ $\mathrm{E}(X_t) = 0$ for all $t$ $\Rightarrow$ $\mathrm{E}(X_t)$ is independent
 
 Now check the autocovariance
 $$
-\begin{align}
+\begin{aligned}
 \mathrm{cov}(X_t, X_{t+h}) &=
 \begin{cases}
 \mathrm{cov}(X_t, X_t) & \text{if } h = 0\\
@@ -80,7 +80,7 @@ $$
 \sigma^2 & \text{if } h = 0\\
 0        & \text{otherwise}
 \end{cases}
-\end{align}
+\end{aligned}
 $$
 
 $\Rightarrow$ $\mathrm{cov}(X_t, X_{t+h})$ does not depend on $t$, depends only on $h$.
@@ -358,11 +358,11 @@ $$
 $$
 Thus, when $h > p$,
 $$
-\begin{align}
+\begin{aligned}
 \rho_{hh} &= \mathrm{cor}(Y_{t+h}-\hat{Y}_{t+h}, Y_t - \hat{Y}_t) \\
 & = \mathrm{cor}(\epsilon_{t+h}, Y_t - \hat{Y}_t) \\
 & = 0,
-\end{align}
+\end{aligned}
 $$
 because, by the causality of the process, the difference $Y_t - \hat{Y}_t$ depends only on $\{ \epsilon_{t+h-1}, \epsilon_{t+h-2},\dots \}$.
 
@@ -382,12 +382,12 @@ For $h = 0$, $\rho_{00} = 1$.
 For $h = 1$, $\rho_{11} = \mathrm{cor}(X_t, X_{t+1}) = \phi$ (no intermediate lags, see @eq-arACF).  
 For $h = 2$, note that $X_{t+2} = \phi X_{t+1} + \epsilon_{t+2}$, then
 $$
-\begin{align}
+\begin{aligned}
 \rho_{22} &= \mathrm{cor}(X_t - P(X_t | X_{t+1}), X_{t+2} - P(X_{t+2} | X_{t+1})) \\
 &= \mathrm{cor}(X_t - P(X_t | X_{t+1}), X_{t+2} - \phi X_{t+1})\\
 &= \mathrm{cor}(X_t - P(X_t | X_{t+1}), \epsilon_{t+2})\\
 &= 0
-\end{align}
+\end{aligned}
 $$
 because the term $X_t - P(X_t | X_{t+1})$ is a function of $X_t$ and $X_{t+1}$ only, while $\epsilon_{t+2}$ is the future noise.
 
@@ -634,7 +634,7 @@ $$
 Note that the covariances in the last line of the above expression will be nonzero if the time indices match up. 
 By plugging different values of $h$ into the above equation, we obtain
 $$
-\begin{align}
+\begin{aligned}
 h  =  0 \rightarrow \gamma(0) &= \mathrm{cov} \left( \epsilon_{t}, \epsilon_{t} \right) + 0 + 0 + \theta^{2}_{1} \mathrm{cov} \left( \epsilon_{t - 1}, \epsilon_{t - 1} \right) \\
 &= \sigma^{2} + \theta^{2}_{1} \sigma^{2} \\
 &= \sigma^{2} \left( 1 + \theta^{2}_{1} \right). \\
@@ -644,14 +644,14 @@ h = 1 \rightarrow \gamma(1) &= 0 + 0 + \theta_{1} \mathrm{cov} \left( \epsilon_{
 \\
 h \geqslant 2 \rightarrow \gamma(h) &= 0 + 0 + 0 + 0 \\
 &= 0.
-\end{align}
+\end{aligned}
 $$
 
 This method generalizes easily to computing autocovariances for MA($q$) models of higher orders.
 
 Recall that ACF is the ACVF standardized by the variance (which is the ACVF at lag zero), hence the ACF
 $$
-\begin{align}
+\begin{aligned}
 \rho(h) &= \frac{\gamma(h)}{\gamma(0)} \\
 &= 
 \begin{cases}
@@ -659,7 +659,7 @@ $$
 \frac{\theta_1}{1 + \theta^2_1} & \text{if } h = 1 \\
 0 & \text{if } h > 1
 \end{cases}
-\end{align}
+\end{aligned}
 $$
 :::
 

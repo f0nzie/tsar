@@ -1292,12 +1292,12 @@ $$
 where $Z_t \sim \mathrm{WN}(0,\sigma^2)$.
 The first-order differences of $X_t$ remove the linear trend:
 $$
-\begin{align}
+\begin{aligned}
 (1 - B)X_t &= X_t - X_{t-1} \\
 &= a + b t + Z_t - (a + b (t - 1) + Z_{t-1}) \\
 &= a + b t + Z_t - a - b t + b - Z_{t-1} \\
 &= b + Z_t + Z_{t-1}.
-\end{align}
+\end{aligned}
 $$
 
 ::: {.callout-note icon=false}
