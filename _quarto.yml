@@ -45,7 +45,8 @@ book:
 bibliography:
     - references.bib
     - refpackages.bib
-csl: C:/Users/Slava/Documents/tsar/springerbasicVL.csl
+#csl: C:/Users/Slava/Documents/tsar/springerbasicVL.csl
+csl: springerbasicVL.csl
 
 appendix-style: default
 
@@ -54,6 +55,13 @@ format:
         code-fold: true
         code-link: true
         theme: cosmo
+        fig-width: 8
+        fig-height: 5
+    pdf:
+        documentclass: scrbook
+        classoption: [enabledeprecatedfontcommands]
+        pdf-engine: xelatex
+        keep-tex: true
         fig-width: 8
         fig-height: 5
 

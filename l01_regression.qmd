@@ -168,10 +168,10 @@ A widely used test for examining whether the residuals in a regression model are
 This test is based on the AR(1) model for $\epsilon_{t}$. 
 The one-tail test alternatives are
 $$
-\begin{align}
+\begin{aligned}
 H_{0}{:} ~ \rho = 0 & ~~ vs. ~~ H_{1}{:} ~ \rho > 0,\\
 H_{0}{:} ~ \rho = 0 & ~~ vs. ~~ H_{1}{:} ~ \rho < 0,
-\end{align}
+\end{aligned}
 $$
 and the two-tail test is
 $$
